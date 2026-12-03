@@ -1,2 +1,4 @@
-# constryktor
-Конструктор по вашему обучению. Учитесь тому, что вам интересно
+Designer
+A constructor for your learning. Learn what you’re truly interested in.
+
+
